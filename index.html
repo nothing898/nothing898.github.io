@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jie Qiao 乔杰 · Wuhan University</title>
+<meta name="description" content="Jie Qiao, School of Computer Science, Wuhan University. Research on video instance segmentation and interactive person retrieval.">
+<link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6%;max-width:1150px;background:#fcfdff;color:#132b48;font:17px/1.6 'Avenir Next','Helvetica Neue',sans-serif}
+a,button{color:#1357bf;font:inherit;font-weight:550;text-decoration:none;cursor:pointer}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
+button{background:none;border:0;padding:0}
+header,nav,footer,.links,section,article{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+nav,.links{gap:22px;flex-wrap:wrap}
+nav a,header a{color:inherit}
+header img{display:block;width:37px}
+section{padding:44px 0 52px;justify-content:space-between}
+section>div{width:56%}
+section img{width:41%}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(52px,6vw,78px);letter-spacing:-.055em;line-height:1.16}
+small{font-size:.39em;letter-spacing:.06em;font-weight:400;color:#506686;vertical-align:middle}
+p{color:#405773;margin:15px 0 20px}
+.links{font-size:15px;row-gap:6px}
+h2{font-size:30px;letter-spacing:-.04em}
+article,footer{border-top:1px solid #dbe4ef}
+article{padding:30px 0;gap:34px}
+h2{padding-bottom:14px}
+h3{line-height:1.32;letter-spacing:-.024em;font-size:22px;margin:5px 0 10px}
+h3 a{color:inherit}
+article p{font-size:15px;margin:6px 0 12px}
+b{color:#132b48;text-decoration:underline;text-underline-offset:3px}
+strong{font-size:14px;color:#146961}
+figure{flex:none;width:27%;margin:0;aspect-ratio:1.72;border-radius:10px;overflow:hidden;background:#e6f0fb}
+.zebra{background:url(results.jpg) 5% 37% / 210% auto}
+svg{display:block;width:100%}
+footer{color:#546782;margin:16px 0}
+:lang(en) .zh,html[lang=zh] .en{display:none}
+@media(max-width:720px){
+body{padding:0 6%;font-size:16px}
+section{display:block;position:relative;padding:40px 0}
+section>div{width:100%}
+section img{position:absolute;right:-2%;top:2px;width:31%}
+h1{font-size:clamp(36px,10vw,54px)}
+small{font-size:16px}
+article{display:block;padding:24px 0}
+figure{width:100%;aspect-ratio:2.25;margin-bottom:16px}
+figure svg{margin-top:-7%}
+.zebra{background-size:170% auto}
+nav,.links{gap:16px}h3{font-size:20px}
+}
+</style>
+<header><a href="./" aria-label="Jie Qiao"><img src="mark.svg" alt=""></a><nav><a href="#papers"><span class="en">Publications</span><span class="zh">论文</span></a><button id="lang">中文</button></nav></header>
+<main>
+<section>
+<div><h1>Jie Qiao <small>乔杰</small></h1>
+<p class="en">I’m an undergraduate at the School of Computer Science, Wuhan University. I study how vision systems track objects across video frames and how they can ask better questions to find a person from a description.</p>
+<p class="zh">我是乔杰，武汉大学计算机学院本科生。我的研究关注视频实例分割与交互式行人检索。我希望模型能在视频中持续跟踪同一目标，也能通过提问，从相似的行人中找到符合描述的人。</p>
+<div class="links"><a href="https://scholar.google.com/citations?user=o9YxG1gAAAAJ">Google Scholar</a><a href="https://github.com/nothing898">GitHub</a><a href="https://orcid.org/0009-0007-7342-9229">ORCID</a></div></div>
+<img src="bird.svg" alt="">
+</section>
+<h2 id="papers"><span class="en">Publications</span><span class="zh">论文</span></h2>
+<article>
+<figure class="zebra" role="img" aria-label="MiNQVIS tracking zebras across frames"></figure>
+<div><strong>ECCV 2026</strong>
+<h3><a href="/MiNQVIS/">MiNQVIS: Mitigating Noisy Queries for Robust Online Video Instance Segmentation</a></h3>
+<p><b>Jie Qiao</b>, Jianxu Chen, Xiaowei Xu</p>
+<div class="links"><a href="/MiNQVIS/"><span class="en">Project</span><span class="zh">项目主页</span></a><a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2227.pdf">PDF</a><a href="https://eccv.ecva.net/virtual/2026/poster/3617">ECCV</a><button data-key="qiao2026minqvis">Copy BibTeX</button></div></div>
+</article>
+<article>
+<figure><svg viewBox="0 0 260 150" aria-hidden="true">
+<defs><g id="person"><path fill="#31476a" d="M-13 38h26l-1 48H4L0 54l-4 32h-8z"/><circle r="10" fill="#e6a97c"/><path d="M-10 0q-3-15 11-12Q13-12 10 0L5-6z" fill="#162e53"/><path d="M-14 45h28l-1-22 6 14 8-3-10-20-11-4Q0 16-6 10l-11 4-10 20 8 3 6-14z"/></g></defs>
+<use href="#person" x="60" y="40" fill="#729ac5"/><use href="#person" x="130" y="40" fill="#fa823f"/><use href="#person" x="200" y="40" fill="#729ac5"/>
+<rect x="98" y="20" width="64" height="115" rx="6" fill="none" stroke="#1263bb" stroke-width="2" stroke-dasharray="6 3"/>
+<path fill="#1357bf" d="M154 12h31v25h-20l-9 8v-8h-2z"/><text x="164" y="31" font-weight="bold" fill="white">?</text></svg></figure>
+<div><strong>NeurIPS 2026</strong>
+<h3><a href="https://neurips.cc/virtual/2026/poster/148774">Listening to the Retriever: Perturbation-Sensitive Question Selection for Interactive Person Retrieval</a></h3>
+<p>Yang Bai, Yunhui Shao, Shuai You, Bin Yang, <b>Jie Qiao</b>, Min Cao, Mang Ye</p>
+<div class="links"><a href="https://neurips.cc/virtual/2026/poster/148774">NeurIPS</a><button data-key="bai2026listening">Copy BibTeX</button></div></div>
+</article>
+</main>
+<footer>© 2026 Jie Qiao<a href="#"><span class="en">Back to top ↑</span><span class="zh">返回顶部 ↑</span></a></footer>
+<script>
+const toggle=document.querySelector('#lang')
+const buttons=document.querySelectorAll('[data-key]')
+function language(zh){
+ document.documentElement.lang=zh?'zh':'en'
+ toggle.textContent=zh?'English':'中文'
+ buttons.forEach(b=>b.textContent=zh?'复制 BibTeX':'Copy BibTeX')
+}
+toggle.onclick=()=>language(document.documentElement.lang==='en')
+buttons.forEach((b,i)=>b.onclick=async()=>{
+ const article=b.closest('article')
+ const title=article.querySelector('h3').textContent.replace('MiNQVIS','{MiNQVIS}')
+ const authors=article.querySelector('p').textContent.split(', ').join(' and ')
+ const venue=i?'Advances in Neural Information Processing Systems':'European Conference on Computer Vision (ECCV)'
+ const bib='@inproceedings{'+b.dataset.key+',\n  title = {'+title+'},\n  author = {'+authors+'},\n  booktitle = {'+venue+'},\n  year = {2026}\n}'
+ try{await navigator.clipboard.writeText(bib);b.textContent=document.documentElement.lang==='en'?'Copied ✓':'已复制 ✓';setTimeout(()=>language(document.documentElement.lang==='zh'),1800)}
+ catch{prompt('BibTeX',bib)}
+})
+</script></html>
